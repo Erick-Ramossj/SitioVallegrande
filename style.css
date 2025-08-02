@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #ffffff;
+  color: #000;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: white;
+}
+
+.logo {
+  width: 130px;
+}
+
+nav button {
+  background-color: orange;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: darkorange;
+}
+
+main {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+.imagen-principal {
+  width: 80%;
+  max-width: 800px;
+  border-radius: 10px;
+  margin: 20px 0;
+}
+
+.seccion {
+  display: none;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.seccion h2 {
+  text-align: center;
+  color: #1a237e;
+}
+
+.boton-leer {
+  background-color: #1976d2;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+footer {
+  background-color: #0d47a1;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+footer .contacto p {
+  margin: 5px 0;
+}
+

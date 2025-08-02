@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valle Grande</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Encabezado con logo y botones -->
+  <header>
+    <img src="img/imagen2.png" alt="Logo Valle Grande" class="logo">
+    <nav>
+      <button onclick="mostrarSeccion('nosotros')">Nosotros</button>
+      <button onclick="mostrarSeccion('historia')">Historia</button>
+      <button onclick="mostrarSeccion('video')">Video</button>
+    </nav>
+  </header>
+
+  <!-- Sección de bienvenida -->
+  <main>
+    <h1>Bienvenidos a Valle Grande</h1>
+    <img src="img/imagen3.jpg" alt="Foto institucional" class="imagen-principal">
+
+    <!-- Sección: Nosotros -->
+    <section id="nosotros" class="seccion">
+      <h2>¿Quiénes somos?</h2>
+      <p>
+        Valle Grande es actualmente un Centro de Educación Superior constituido por la Promotora de Obras Sociales y de Instrucción Popular (PROSIP) el 25 de febrero de 1965, reconocido por el Ministerio de Agricultura mediante Resolución Directoral N° 04383-AG-DGAG del 2 de junio de 1983 y por el Ministerio de Educación mediante Resolución Ministerial N°0751-92-ED.
+      </p>
+
+      <h3>Misión</h3>
+      <p>
+        Formar personas en el ámbito técnico profesional, considerando el sentido trascendente del hombre, desarrollando en ellos competencias, que faciliten su inserción laboral, contribuyendo de esta manera al desarrollo del país.
+      </p>
+
+      <h3>Visión</h3>
+      <p>
+        Ser una institución referente de excelencia de la educación técnico profesional del Perú, asociada al sector productivo.
+      </p>
+    </section>
+
+    <!-- Sección: Historia -->
+    <section id="historia" class="seccion">
+      <h2>Desarrollo histórico</h2>
+      <p>
+        Han transcurrido casi 50 años de trabajo y continuamos con el mismo deseo, seguir contribuyendo con el bienestar de las familias de Cañete y Yauyos.
+      </p>
+      <a href="https://vallegrande.edu.pe/nosotros/" target="_blank">
+        <button class="boton-leer">Leer más</button>
+      </a>
+    </section>
+
+    <!-- Sección: Video -->
+    <section id="video" class="seccion">
+      <h2>Visita nuestro canal de Youtube</h2>
+      <img src="img/imagen1.png" alt="Imagen Video Valle Grande">
+    </section>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="contacto">
+      <h3>Contacto</h3>
+      <p>RUC: 20120099095</p>
+      <p>Razón Social: I.E.S.T.P. Valle Grande</p>
+      <p>Ant. Panamericana Sur: Km. 144, San Vicente de Cañete, Lima, Perú. Apartado Postal 70.</p>
+      <p>📞 (01) 581-2261</p>
+      <p>✉ informes@vallegrande.edu.pe</p>
+      <p>🌐 www.vallegrande.edu.pe</p>
+    </div>
+  </footer>
+
+  <script>
+    function mostrarSeccion(id) {
+      document.querySelectorAll('.seccion').forEach(sec => sec.style.display = 'none');
+      document.getElementById(id).style.display = 'block';
+    }
+
+    window.onload = () => {
+      document.querySelectorAll('.seccion').forEach(sec => sec.style.display = 'none');
+    };
+  </script>
+
+</body>
+</html>
